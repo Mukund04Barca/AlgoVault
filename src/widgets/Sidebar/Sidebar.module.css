@@ -1,0 +1,4 @@
+.sidebar {
+  z-index: 40;
+  will-change: width;
+}
